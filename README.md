@@ -13,6 +13,7 @@ Hola, me llamo Sergio Gonzalez Dominguez quiero ser un desarrollador freelancer 
   |     3|Java Scrip     |
   
 </details>
+
 ### Juego que me inspira...
 
 Este juego es el que me inspira a ser desarrollador de videojuegos.
