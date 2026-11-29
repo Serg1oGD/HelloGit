@@ -1,2 +1,1 @@
-Hola,
-Quieres usar git o github pos estudia.
+### Hola, buen dia
